@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contacto — SitiosSV</title>
+  <meta name="description" content="Hablemos de tu sitio web. Escríbenos y te respondemos con una propuesta clara y honesta." />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><span class="emoji-icon">🧩</span> SitiosSV</a>
+      <nav class="main-nav">
+        <a href="index.html">Inicio</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html" class="active">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section container">
+      <h1>Hablemos</h1>
+      <p>
+        Cuéntanos qué necesitas: una landing, un sitio institucional o una app con procesos a medida. Respondemos con tiempos y costos claros.
+      </p>
+      <ul class="contact-list">
+        <li><span class="emoji-icon">📧</span> correo: hola@sitiossv.com</li>
+        <li><span class="emoji-icon">🌐</span> dominio: sitiossv.com</li>
+        <li><span class="emoji-icon">📍</span> San Salvador, El Salvador</li>
+      </ul>
+    </section>
+
+    <!-- Contacto (form en cada página) -->
+    <section id="contacto" class="section container">
+      <h2 class="section-title"><span class="emoji-icon">✉️</span> Contáctanos</h2>
+      <form class="contact-form" novalidate>
+        <div class="form-row">
+          <label for="nombre">Nombre</label>
+          <input id="nombre" name="nombre" type="text" required minlength="2" autocomplete="name" />
+        </div>
+
+        <div class="form-row">
+          <label for="email">Correo electrónico</label>
+          <input id="email" name="email" type="email" required inputmode="email" autocomplete="email" />
+        </div>
+
+        <div class="form-row">
+          <label for="empresa">Tu empresa</label>
+          <input id="empresa" name="empresa" type="text" required autocomplete="organization" />
+        </div>
+
+        <div class="form-row">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" required minlength="10" rows="5"></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn" type="submit">Enviar</button>
+          <span class="form-status" aria-live="polite"></span>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> SitiosSV. Respuestas rápidas y expectativas claras.</p>
+      <p class="muted-text">San Salvador, El Salvador</p>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nosotros — SitiosSV</title>
+  <meta name="description" content="Sobre SitiosSV: estudio de diseño y desarrollo web en El Salvador. Enfoque en claridad, rendimiento y resultados." />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><span class="emoji-icon">🧩</span> SitiosSV</a>
+      <nav class="main-nav">
+        <a href="index.html">Inicio</a>
+        <a href="nosotros.html" class="active">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section container">
+      <h1>Nos mueve la claridad</h1>
+      <p>
+        Somos un estudio pequeño en San Salvador que diseña y construye sitios web rápidos y
+        fáciles de usar. Preferimos la simplicidad que convierte: estructura clara, contenido directo
+        y una navegación que no se interpone.
+      </p>
+
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-icon"><span class="emoji-icon">🧭</span></div>
+          <h3>Proceso</h3>
+          <p>Descubrimiento, prototipo y entrega. Hablamos en términos simples, acordamos objetivos y medimos resultados.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon"><span class="emoji-icon">📐</span></div>
+          <h3>Diseño</h3>
+          <p>Interfaz limpia y enfocada en la lectura. Tipografía del sistema, contraste correcto y jerarquía visual clara.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon"><span class="emoji-icon">🧱</span></div>
+          <h3>Tecnología</h3>
+          <p>Front-end con HTML, CSS y JS. Cuando necesitas lógica de negocio, usamos Laravel para un backend a la medida.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contacto (form en cada página) -->
+    <section id="contacto" class="section container">
+      <h2 class="section-title"><span class="emoji-icon">✉️</span> Contáctanos</h2>
+      <form class="contact-form" novalidate>
+        <div class="form-row">
+          <label for="nombre">Nombre</label>
+          <input id="nombre" name="nombre" type="text" required minlength="2" autocomplete="name" />
+        </div>
+
+        <div class="form-row">
+          <label for="email">Correo electrónico</label>
+          <input id="email" name="email" type="email" required inputmode="email" autocomplete="email" />
+        </div>
+
+        <div class="form-row">
+          <label for="empresa">Tu empresa</label>
+          <input id="empresa" name="empresa" type="text" required autocomplete="organization" />
+        </div>
+
+        <div class="form-row">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" required minlength="10" rows="5"></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn" type="submit">Enviar</button>
+          <span class="form-status" aria-live="polite"></span>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> SitiosSV. Enfoque en rendimiento y una comunicación clara.</p>
+      <p class="muted-text">San Salvador, El Salvador</p>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

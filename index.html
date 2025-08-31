@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SitiosSV — Diseño web moderno en El Salvador</title>
+  <meta name="description" content="SitiosSV: diseño web moderno, rápido y elegante para negocios en El Salvador. Sitios estáticos o con backend en Laravel cuando se necesita." />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><span class="emoji-icon">🧩</span> SitiosSV</a>
+      <nav class="main-nav">
+        <a href="index.html" class="active">Inicio</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1>Diseño web moderno para negocios en El Salvador</h1>
+        <p>
+          Creamos sitios rápidos, elegantes y fáciles de administrar. Empezamos con HTML, CSS y JavaScript; cuando el proyecto lo amerita, construimos backend a medida con Laravel. También te guiamos con dominio y hosting si lo necesitas.
+        </p>
+        <a href="#contacto" class="btn">Contáctanos</a>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section container">
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-icon"><span class="emoji-icon">⚡️</span></div>
+          <h3>Rendimiento real</h3>
+          <p>Código limpio, sin dependencias innecesarias y mejores prácticas para que tu sitio cargue muy rápido.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon"><span class="emoji-icon">🎮</span></div>
+          <h3>Estética clara</h3>
+          <p>Interfaz minimalista inspirada en layouts tipo “Laracasts”: tipografía legible, jerarquía visual y foco en el contenido.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon"><span class="emoji-icon">🛡️</span></div>
+          <h3>Escalable</h3>
+          <p>Listo para crecer: desde sitio informativo hasta app con formularios avanzados y procesos en la nube.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section container muted">
+      <div class="cta">
+        <div class="cta-left">
+          <h2>¿Listo para un sitio que se vea profesional?</h2>
+          <p>Trabajemos una web clara y veloz que represente a tu negocio como se merece.</p>
+        </div>
+        <div class="cta-right">
+          <a href="#contacto" class="btn btn-secondary">Empezar ahora</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto (form en cada página) -->
+    <section id="contacto" class="section container">
+      <h2 class="section-title"><span class="emoji-icon">✉️</span> Contáctanos</h2>
+      <form class="contact-form" novalidate>
+        <div class="form-row">
+          <label for="nombre">Nombre</label>
+          <input id="nombre" name="nombre" type="text" required minlength="2" autocomplete="name" />
+        </div>
+
+        <div class="form-row">
+          <label for="email">Correo electrónico</label>
+          <input id="email" name="email" type="email" required inputmode="email" autocomplete="email" />
+        </div>
+
+        <div class="form-row">
+          <label for="empresa">Tu empresa</label>
+          <input id="empresa" name="empresa" type="text" required autocomplete="organization" />
+        </div>
+
+        <div class="form-row">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" required minlength="10" rows="5"></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn" type="submit">Enviar</button>
+          <span class="form-status" aria-live="polite"></span>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> SitiosSV. Hecho con <span class="emoji-icon">💻</span> y buenas prácticas.</p>
+      <p class="muted-text">San Salvador, El Salvador</p>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

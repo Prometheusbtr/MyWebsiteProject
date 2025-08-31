@@ -1,0 +1,114 @@
+:root{
+  --bg: #f8fafc;           /* slate-50 */
+  --panel: #ffffff;
+  --text: #0f172a;         /* slate-900 */
+  --muted: #475569;        /* slate-600 */
+  --border: #e2e8f0;       /* slate-200 */
+  --primary: #0ea5e9;      /* sky-500 */
+  --primary-ink: #063b4c;
+  --accent: #22c55e;       /* green-500 */
+  --shadow: 0 10px 30px rgba(2, 8, 23, 0.06);
+}
+
+*{ box-sizing: border-box; }
+html, body{ height: 100%; }
+body{
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.6;
+}
+
+/* Layout */
+.container{ width: 100%; max-width: 1100px; margin: 0 auto; padding: 0 16px; }
+.section{ padding: 64px 0; }
+.section.muted{ background: #f1f5f9; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.section-title{ font-size: 28px; margin: 0 0 24px; display: flex; align-items: center; gap: 8px; }
+.grid-3{ display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+@media (max-width: 900px){ .grid-3{ grid-template-columns: 1fr; } }
+
+/* Header */
+.site-header{
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(255,255,255,0.9);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(8px);
+}
+.header-inner{ display: flex; align-items: center; justify-content: space-between; height: 64px; }
+.brand{ text-decoration: none; color: var(--text); font-weight: 700; display: flex; align-items: center; gap: 10px; }
+.main-nav a{
+  text-decoration: none; color: var(--muted); margin-left: 16px; padding: 8px 10px; border-radius: 10px;
+}
+.main-nav a:hover{ background: #eef2f7; color: var(--text); }
+.main-nav .active{
+  color: var(--primary-ink);
+  background: linear-gradient(180deg, #e0f2fe, #bae6fd);
+  border: 1px solid #7dd3fc;
+}
+
+/* Hero */
+.hero{
+  background: radial-gradient(1200px 400px at 50% -150px, #e0f2fe, transparent), var(--bg);
+  border-bottom: 1px solid var(--border);
+}
+.hero-inner{ padding: 72px 0; text-align: center; }
+.hero h1{ font-size: 40px; line-height: 1.2; margin: 0 0 16px; }
+.hero p{ color: var(--muted); max-width: 760px; margin: 0 auto 28px; }
+
+/* Cards */
+.card{
+  background: var(--panel); border: 1px solid var(--border); border-radius: 16px; padding: 20px; box-shadow: var(--shadow);
+}
+.card h3{ margin: 12px 0 8px; }
+.card p{ margin: 0; color: var(--muted); }
+.card-icon{ font-size: 32px; }
+
+/* CTA */
+.cta{
+  display: grid; grid-template-columns: 1fr auto; gap: 20px; align-items: center;
+  background: linear-gradient(180deg, #ecfeff, #f0fdf4);
+  border: 1px solid #a7f3d0; border-radius: 16px; padding: 24px; box-shadow: var(--shadow);
+}
+@media (max-width: 700px){ .cta{ grid-template-columns: 1fr; } }
+.cta h2{ margin: 0 0 6px; }
+.cta p{ margin: 0; color: var(--muted); }
+
+/* Footer */
+.site-footer{ border-top: 1px solid var(--border); padding: 24px 0; background: #ffffffb3; }
+.footer-inner{ text-align: center; }
+.muted-text{ color: var(--muted); margin: 6px 0 0; }
+
+/* Buttons */
+.btn{
+  display: inline-block; border: none; cursor: pointer; text-decoration: none;
+  background: linear-gradient(180deg, #38bdf8, #0ea5e9);
+  color: white; padding: 12px 18px; border-radius: 12px; box-shadow: var(--shadow); font-weight: 600;
+}
+.btn:hover{ filter: brightness(1.05); }
+.btn:active{ transform: translateY(1px); }
+.btn.btn-secondary{
+  background: linear-gradient(180deg, #34d399, #22c55e);
+}
+
+/* Emoji "icons" */
+.emoji-icon{
+  font-size: 28px; line-height: 1; display: inline-block;
+  text-shadow: 0 1px 0 rgba(0,0,0,0.08);
+}
+
+/* Forms */
+.contact-form{ max-width: 720px; margin: 0; }
+.form-row{ display: grid; gap: 8px; margin-bottom: 16px; }
+label{ font-weight: 600; }
+input, textarea{
+  background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
+  padding: 12px 14px; font-size: 16px; outline: none;
+}
+input:focus, textarea:focus{ border-color: #7dd3fc; box-shadow: 0 0 0 4px #e0f2fe; }
+.form-actions{ display: flex; align-items: center; gap: 12px; }
+.form-status{ min-height: 24px; color: var(--muted); font-size: 14px; }
+
+/* Lists */
+.contact-list{ list-style: none; padding: 0; margin: 18px 0 0; }
+.contact-list li{ display: flex; align-items: center; gap: 10px; padding: 6px 0; }
